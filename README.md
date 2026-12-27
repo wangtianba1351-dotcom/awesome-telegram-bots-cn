@@ -135,7 +135,7 @@
 | **[@zh_secretary_bot](https://t.me/zh_secretary_bot)** | SE 索引秘书：协助索引和发现群组与频道 | — |
 | **[@zh_groups_bot](https://t.me/zh_groups_bot)** | TGCN 群组频道狐：中文群组搜索与推荐 | — |
 | **[@yun_sou_bot](https://t.me/yun_sou_bot)** | 云搜：中文群组/频道搜索，分类导航与热门搜索 | — |
-| **[@miao6bot](https://t.me/miao6bot)** | 秒搜：中文关键词搜索公开频道、群组，以及其中的视频、图片与文字帖子，支持按类型筛选；网页版 [https://miao6bot.cc/](https://miao6bot.cc/) | — |
+| **[@miao6bot](https://t.me/miao6bot?start=seo)** | 秒搜：中文关键词搜索公开频道、群组，以及其中的视频、图片与文字帖子，支持按类型筛选；网页版 [https://miao6bot.cc/](https://miao6bot.cc/)；收录约 3,200万+ 公开帖子、1,100万+ 视频、13.5万+ 频道与群组、6.1万+ 18+ 频道与群组 | — |
 
 
 ---
